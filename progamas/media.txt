@@ -1,0 +1,30 @@
+namespace Programas_C_;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Fale a primeira nota");
+        double n1 = Convert.ToDouble(Console.ReadLine());
+
+        Console.WriteLine("Fale a segunda nota");
+        double n2 = Convert.ToDouble(Console.ReadLine());
+
+        Console.WriteLine("Fale a terceira nota");
+        double n3 = Convert.ToDouble(Console.ReadLine());
+
+        double resp = Media(n1, n2, n3);
+
+        Console.Write($"A media da sua nota é {resp.ToString("0.00")}");
+
+
+
+    }
+
+    public static double Media(double n1, double n2, double n3)
+    {
+        double cont = (n1 + n2 + n3) / 3;
+        return cont;
+   }
+
+}

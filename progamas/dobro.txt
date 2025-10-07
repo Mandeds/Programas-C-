@@ -1,0 +1,14 @@
+namespace Programas_C_;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Fale um numero:");
+        int num1 = Convert.ToInt32(Console.ReadLine());
+        ;
+        double rep = num1 * 2;
+
+        Console.WriteLine($"O dobro de {num1} é {rep}");
+    }
+}

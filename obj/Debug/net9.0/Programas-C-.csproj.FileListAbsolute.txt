@@ -1,0 +1,14 @@
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\bin\Debug\net9.0\Programas-C-.exe
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\bin\Debug\net9.0\Programas-C-.deps.json
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\bin\Debug\net9.0\Programas-C-.runtimeconfig.json
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\bin\Debug\net9.0\Programas-C-.dll
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\bin\Debug\net9.0\Programas-C-.pdb
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.AssemblyInfoInputs.cache
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.AssemblyInfo.cs
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.csproj.CoreCompileInputs.cache
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.dll
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\refint\Programas-C-.dll
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.pdb
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\Programas-C-.genruntimeconfig.cache
+C:\Users\ra45012145895\Documents\GitHub\Programas-C-\obj\Debug\net9.0\ref\Programas-C-.dll

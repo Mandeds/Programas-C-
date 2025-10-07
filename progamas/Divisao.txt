@@ -1,0 +1,25 @@
+namespace Programas_C_;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Fale um numero:");
+        double num1 = Convert.ToInt32(Console.ReadLine());
+
+        Console.WriteLine("Fale o segundo numero:");
+        double num2 = Convert.ToInt32(Console.ReadLine());
+
+        double resp = Divisao(num1, num2);
+
+        Console.WriteLine($"A divisão de {num1} e {num2} vai ser {resp}");
+        
+    }
+
+    public static double Divisao(double num1, double num2)
+    {
+        double resp = num1 + num2;
+        return resp;
+    }
+
+}

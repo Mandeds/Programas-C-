@@ -1,0 +1,17 @@
+namespace Programas_C_;
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.WriteLine("Fale um numero:");
+        int num1 = Convert.ToInt32(Console.ReadLine());
+
+        Console.WriteLine("Fale o segundo numero:");
+        int num2 = Convert.ToInt32(Console.ReadLine());
+
+        double rep = num1 - num2;
+
+        Console.WriteLine($"A subtração de {num1} e {num2} é {rep}");
+    }
+}
